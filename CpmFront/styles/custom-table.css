@@ -1,0 +1,122 @@
+.custom-table-fixed-header {
+    width: 100%; /* Full width */
+    border-collapse: collapse; /* Collapsed borders */
+    margin: 0; /* Optional: To remove any default margin */
+ 
+
+  }
+  
+  .custom-table-fixed-header th,
+  .custom-table-fixed-header td {
+    border-bottom: 1px solid #ddd; /* Bottom border for each row */
+    padding: 8px; /* Padding of 5px */
+    cursor:pointer;
+  }
+
+  
+  .custom-table-fixed-header thead {
+    position: sticky;
+    top: 0; /* Make the header stick at the top */
+    background-color: #fff; /* Optional: Set a background for the sticky header */
+    z-index: 1; /* Optional: Ensure the header stays above the body */
+  }
+  
+  .custom-table-fixed-header th {
+    text-align: left; /* Align header text to the left */
+    background-color: #bdbfc0; 
+    color:rgb(14, 6, 6);
+    font-weight: bold;;
+  }
+  .custom-table-fixed-header tbody  tr:hover, tfoot  tr:hover{
+ background-color: #e6e5e5;
+    cursor:pointer;
+  }
+
+  .fixed-footer  tfoot {
+    position: sticky;
+    bottom: 0; /* Make the header stick at the top */
+    background-color: #fff; /* Optional: Set a background for the sticky header */
+    z-index: 1; /* Optional: Ensure the header stays above the body */
+  }
+  .fixed-footer  tfoot tr {
+    background-color: #c4c4c5;
+    /* color: white; */
+    font-weight: bold; 
+  }
+  .root-bg-1 th{
+    background-color: #1976d2 !important;
+    color:white !important; 
+  }
+
+  .selected-rows-st-1  {
+    background:#ddddf9; 
+   font-weight:bold;
+  
+   
+  }
+
+  .root-header{
+     background:#1976d2; 
+     color: white ;
+     padding:7px
+  }
+
+
+/*   
+for small0rows  */
+
+
+
+.row-sm .MuiTableCell-root {
+  padding: 3px 8px !important;
+  font-size: 10px !important;
+}
+
+.row-sm .MuiTableRow-root:hover {
+  background-color: #e9e9e9 !important; /* Light gray hover effect */
+  cursor: pointer;
+}
+.row-sm td {
+ border:1px solid #ccc;
+}
+
+/* Spinner styles */
+/* Full-screen spinner overlay */
+#spinner-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(17, 17, 17, 0.5); /* Semi-transparent background to block the fields */
+  display: none; /* Hidden by default */
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Make sure it covers all content */
+}
+
+/* Spinner itself */
+#spinner {
+  border: 5px solid #f3f3f3;
+  border-top: 5px solid #0d75b9;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+/* Simple spinner animation */
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* For the spinner overlay visibility */
+#spinner-overlay.hidden {
+  display: none;
+}
+
+#spinner-overlay.visible {
+  display: flex; /* Show the overlay and center the spinner */
+}
+
